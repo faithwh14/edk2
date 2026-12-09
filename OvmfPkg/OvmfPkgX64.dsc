@@ -1199,3 +1199,7 @@
 !if $(TPM2_ENABLE) == TRUE || $(CC_MEASUREMENT_ENABLE) == TRUE
   MdeModulePkg/Universal/SmbiosMeasurementDxe/SmbiosMeasurementDxe.inf
 !endif
+
+# >>>>>>>>>> MY BEGIN (wh) — personal modules, not upstream >>>>>>>>>>
+MyDumpPkg/MyDumpDxe/MyDumpDxe.inf
+# <<<<<<<<<< MY END (wh) <<<<<<<<<<
