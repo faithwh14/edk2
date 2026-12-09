@@ -1200,3 +1200,5 @@
   MdeModulePkg/Universal/SmbiosMeasurementDxe/SmbiosMeasurementDxe.inf
 !endif
 
+MyDumpPkg/MyDumpDxe/MyDumpDxe.inf
+
